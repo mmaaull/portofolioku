@@ -132,15 +132,12 @@ export default function AboutSection() {
               <div className="mt-4 p-4 rounded-2xl bg-zinc-950/70 border border-zinc-800/80 flex items-center justify-between">
                 <div>
                   <p className="text-[10px] font-mono text-zinc-500">Indeks Prestasi Kumulatif</p>
-                  <p className="text-2xl font-black text-white mt-1">3.93 <span className="text-xs text-zinc-500">/ 4.00</span></p>
-                </div>
-                <div className="h-10 px-3 bg-cyan-500/10 border border-cyan-500/20 rounded-xl flex items-center justify-center">
-                  <span className="text-xs font-mono font-bold text-cyan-400">Pujian (Cumlaude)</span>
+                  <p className="text-2xl font-black text-white mt-1">3.91 <span className="text-xs text-zinc-500">/ 4.00</span></p>
                 </div>
               </div>
 
               <p className="text-xs text-zinc-400 leading-relaxed pt-2">
-                Kurikulum berfokus pada manajemen proyek IT, analisis dan desain sistem informasi, pemrograman web & mobile enterprise, serta rekayasa perangkat lunak.
+                Kurikulum berfokus pada manajemen proyek IT, analisis dan desain sistem informasi, pemrograman web & mobile enterprise, serta pemrograman game.
               </p>
             </div>
           </div>
