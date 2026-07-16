@@ -116,7 +116,7 @@ export default function AboutSection() {
 
             <div className="relative space-y-4">
               <span className="inline-block px-3 py-1 rounded-full text-[10px] font-mono font-bold bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
-                2022 - Sekarang
+                2024 - Sekarang
               </span>
 
               <div>
